@@ -101,6 +101,11 @@ activecollab attachment list 22 --project 7
 
 Add `--json` to any command when consuming its stable envelope from a script.
 
+The `body_plain_text` field of tasks and comments is derived by the CLI from
+the HTML `body`. ActiveCollab 7.4.765 can return a `body_plain_text` that ends
+after the first paragraph, so the server's value is used only when `body` is
+empty.
+
 ## Preview every state change
 
 Commands that change ActiveCollab or write a downloaded file expose a local
